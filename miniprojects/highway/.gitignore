@@ -1,0 +1,61 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# UA-DETRAC raw dataset (do not commit)
+DETRAC-Images
+DETRAC-Train-Annotations-XML
+DETRAC-Test-Annotations-XML
+data/
+datasets/
+dataset/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.csv
+*.jsonl
+*.parquet
+*.npy
+*.npz
+
+# Large media files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# Trained weights and outputs
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.safetensors
+outputs/
+outputs_small/
+outputs_quick/
+outputs_sequence01/
+artifacts/
+runs/
+
+# Logs and temp summaries
+*.log
+run_summary.txt

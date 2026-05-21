@@ -1,0 +1,48 @@
+# Python/cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editors/OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local datasets and generated artifacts
+data/
+datasets/
+dataset/
+outputs/
+runs/
+artifacts/
+
+# Videos and trained models
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.safetensors
+
+# Archives and logs
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.log
